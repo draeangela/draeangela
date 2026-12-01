@@ -60,6 +60,6 @@ Here are a few of my most recent projects.
 
 <a href="[Personal Website]" target="_blank"><img src="https://img.shields.io/badge/Website-FF5722?style=for-the-badge&logo=website&logoColor=white" alt="Website Badge"/></a>
 <a href="mailto:draeangela@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge"/></a>
-<a href="[Linkedin]" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/></a>
+<a href="[Linkedin]" target="https://www.linkedin.com/in/drae-angela-vizcarra-b51160389/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/></a>
 
 ---
